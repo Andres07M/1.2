@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Magical Nights ✨🌙</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="bg-stars"></div>
+  <div class="bg-stars twinkle"></div>
+
+  <div class="meteor meteor-1"></div>
+  <div class="meteor meteor-2"></div>
+  <div class="meteor meteor-3"></div>
+
+  <div id="heartLayer" class="heartLayer" aria-hidden="true"></div>
+
+  <div class="fairy">
+    <div class="wire"></div>
+    <span class="bulb b1"></span><span class="bulb b2"></span><span class="bulb b3"></span>
+    <span class="bulb b4"></span><span class="bulb b5"></span><span class="bulb b6"></span>
+  </div>
+
+  <div class="moonWrap" aria-hidden="true"><div class="moon"></div></div>
+  <div class="silhouette"></div>
+
+  <main class="wrap">
+    <header class="hero">
+      <h1>Magical Nights</h1>
+      <p class="subtitle">Mensajes del 28 de enero al 15 de febrero 💛</p>
+    </header>
+
+    <section class="panel">
+      <div class="grid" id="grid"></div>
+      <p class="hint">Toca una fecha, escribe la contraseña y se abrirá el mensaje ✨</p>
+    </section>
+  </main>
+
+  <div class="backdrop" id="backdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="mhead">
+        <div>
+          <div class="mdate" id="mDate">Fecha</div>
+          <div class="msub">Un mensaje para ti</div>
+        </div>
+        <div class="mBtns">
+          <button class="btn small" id="copyBtn">Copiar</button>
+          <button class="btn small ghost" id="closeBtn">Cerrar</button>
+        </div>
+      </div>
+      <div class="mbody" id="mBody"></div>
+      <div class="mfoot">
+        <button class="btn" id="playBtn">▶ Reproducir canción</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Copiado ✨</div>
+  <audio id="player" preload="none"></audio>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
